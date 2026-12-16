@@ -1,0 +1,218 @@
+apps/web/features/landing/site/cloud-page.tsx
+  s_29c9d0bd3145a3::t_959723b92e6e2c 210
+server/internal/daemon/local_skills.go
+  s_29c9d0bd3145a3::t_5fcc072ab4715f 256-257
+apps/docs/content/docs/compare/openhands-devin-factory.pt-BR.mdx
+  s_29c9d0bd3145a3::t_2c58e45de4dae9 6,22
+apps/docs/components/demos/provider-picker-tools.ts
+  s_29c9d0bd3145a3::t_d9d3856124191e 22
+server/internal/daemon/local_skills_test.go
+  s_29c9d0bd3145a3::t_2ee1b5d757e714 124-135
+CLI_AND_DAEMON.md
+  s_29c9d0bd3145a3::t_bc9d8af396c0ec 321,531,543,557-558
+apps/web/features/landing/i18n/site-en.ts
+  s_29c9d0bd3145a3::t_25dc725f5cf684 182
+server/internal/daemon/daemon.go
+  s_29c9d0bd3145a3::t_e57d0302ae77fb 7509
+apps/docs/content/docs/environment-variables.ko.mdx
+  s_29c9d0bd3145a3::t_f770982e3a1d6c 386
+server/pkg/agent/launch_test.go
+  s_29c9d0bd3145a3::t_d051df0eaa762a 51,163
+apps/docs/content/docs/compare/worktree-managers.mdx
+  s_29c9d0bd3145a3::t_13dbd28dee24ef 27
+apps/web/features/landing/i18n/site-ja.ts
+  s_29c9d0bd3145a3::t_4303f05d18a301 180
+packages/core/agents/mcp-support.test.ts
+  s_29c9d0bd3145a3::t_ea9159e9f2f5cd 10
+server/pkg/agent/acp_stop_reason_unix_test.go
+  s_29c9d0bd3145a3::t_ff231c5b9f0323 51,86-91
+apps/docs/content/docs/compare/openhands-devin-factory.zh-Hant.mdx
+  s_29c9d0bd3145a3::t_dcc071d43a74e5 6,22
+apps/docs/content/docs/providers.mdx
+  s_29c9d0bd3145a3::t_5b15f323ee3710 3,9,37
+apps/docs/content/docs/compare/linear-jira.mdx
+  s_29c9d0bd3145a3::t_e108cca52212df 21
+scripts/agent-cli-command-names.txt
+  s_29c9d0bd3145a3::t_0722fa6762fe98 17
+apps/web/features/landing/i18n/ja.ts
+  s_29c9d0bd3145a3::t_86eb77c2dbb985 21,26
+apps/docs/content/docs/compare/linear-jira.pt-BR.mdx
+  s_29c9d0bd3145a3::t_4c9fdd375c44c8 21
+apps/docs/content/docs/providers.ko.mdx
+  s_29c9d0bd3145a3::t_aeff446d1db1c7 3,9,37
+packages/views/runtimes/components/runtime-profile-catalog.ts
+  s_29c9d0bd3145a3::t_848a60460bb46f 37
+apps/docs/content/docs/compare/openhands-devin-factory.ja.mdx
+  s_29c9d0bd3145a3::t_3df54c3d9ad42f 6,22
+server/internal/daemon/remote_mcp_broker.go
+  s_29c9d0bd3145a3::t_6009b2931b3133 162
+apps/docs/content/docs/providers.zh.mdx
+  s_29c9d0bd3145a3::t_9e5cce8166e5cd 3,9,37
+apps/docs/content/docs/environment-variables.fr.mdx
+  s_29c9d0bd3145a3::t_4e3b1d6f3c5190 383
+server/internal/daemon/agents_probe_areal_test.go
+  s_29c9d0bd3145a3::t_3b0e8b628b08b7 1-58
+apps/docs/content/docs/environment-variables.ja.mdx
+  s_29c9d0bd3145a3::t_cca0b6e84dae6b 386
+packages/views/runtimes/components/provider-logo.tsx
+  s_29c9d0bd3145a3::t_618e0a4d7d1a1b 6,479-480
+server/internal/daemon/config.go
+  s_29c9d0bd3145a3::t_485206bddaf0bf 150,317,1057
+apps/web/features/landing/i18n/ko.ts
+  s_29c9d0bd3145a3::t_b8ff30296ce3d4 21,26
+server/internal/daemon/agents_probe.go
+  s_29c9d0bd3145a3::t_f8e5524b1f6ae5 338-341
+apps/docs/content/docs/compare/worktree-managers.pt-BR.mdx
+  s_29c9d0bd3145a3::t_b63e9f6dcd8cc7 27
+server/pkg/agent/models.go
+  s_29c9d0bd3145a3::t_44ffce54c28423 335-338
+server/internal/daemon/execenv/execenv_test.go
+  s_29c9d0bd3145a3::t_a9ad372dd56851 1232-1238
+apps/web/features/landing/i18n/site-ko.ts
+  s_29c9d0bd3145a3::t_7b814203c40007 180
+server/pkg/agent/agent.go
+  s_29c9d0bd3145a3::t_51986c73c3736e 399,440,449-450,484,601-602,663
+apps/docs/content/docs/providers.ja.mdx
+  s_29c9d0bd3145a3::t_6ff74b5b59a2e4 3,9,37
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_29c9d0bd3145a3::t_22b31159646ac4 386
+apps/docs/content/docs/compare/linear-jira.ko.mdx
+  s_29c9d0bd3145a3::t_3d5e3c595c3387 21
+packages/core/agents/mcp-support.ts
+  s_29c9d0bd3145a3::t_84e8f33466f093 31
+server/pkg/agent/version_test.go
+  s_29c9d0bd3145a3::t_1a2c1b78c669ad 21,233-234
+README.md
+  s_29c9d0bd3145a3::t_2e1ada1b09850d 99,166,217,220,240,305
+apps/docs/content/docs/compare/openhands-devin-factory.ko.mdx
+  s_29c9d0bd3145a3::t_5f532643f2eead 6,22
+server/pkg/agent/areal_integration_test.go
+  s_29c9d0bd3145a3::t_18081acf3cd1d1 1-148
+packages/core/types/agent.ts
+  s_29c9d0bd3145a3::t_b13802c1e7cd32 147
+apps/docs/content/docs/compare/linear-jira.zh.mdx
+  s_29c9d0bd3145a3::t_3953115d2161e3 21
+README.ja.md
+  s_29c9d0bd3145a3::t_cde3ad666b5706 216,236
+apps/docs/content/docs/compare/openhands-devin-factory.mdx
+  s_29c9d0bd3145a3::t_64cdf89faa0fbc 6,22
+apps/docs/content/docs/environment-variables.zh-Hant.mdx
+  s_29c9d0bd3145a3::t_0fb96224f7d808 382
+server/migrations/839_runtime_profile_add_areal.up.sql
+  s_29c9d0bd3145a3::t_c931fdb215e6f9 1-38
+README.zh.md
+  s_29c9d0bd3145a3::t_6e205daf8e9eff 206,226
+apps/docs/content/docs/providers.pt-BR.mdx
+  s_29c9d0bd3145a3::t_cae6c913459d05 3,9,37
+apps/docs/content/docs/install-agent-runtime.fr.mdx
+  s_29c9d0bd3145a3::t_e78d46817512cf 37,79,148-153
+server/pkg/agent/version.go
+  s_29c9d0bd3145a3::t_14d7aaa6afcbae 27
+apps/docs/content/docs/compare/openhands-devin-factory.zh.mdx
+  s_29c9d0bd3145a3::t_467f20bcbd832f 6,22
+packages/core/runtimes/display.test.ts
+  s_29c9d0bd3145a3::t_15accf05554106 110-116
+apps/docs/content/docs/install-agent-runtime.pt-BR.mdx
+  s_29c9d0bd3145a3::t_f8ec879a3e989c 37,79,148-153
+apps/web/features/landing/i18n/zh.ts
+  s_29c9d0bd3145a3::t_1dc5e9b1eb334b 17,22
+packages/views/runtimes/components/runtime-profile-catalog.test.ts
+  s_29c9d0bd3145a3::t_4643f9f568896d 72-75
+server/pkg/agent/launch.go
+  s_29c9d0bd3145a3::t_d5627cb3f2c359 542
+apps/docs/content/docs/compare/worktree-managers.zh-Hant.mdx
+  s_29c9d0bd3145a3::t_b423162881e49c 27
+apps/docs/content/docs/compare/worktree-managers.zh.mdx
+  s_29c9d0bd3145a3::t_18db97366b30e2 27
+apps/docs/content/docs/compare/worktree-managers.ja.mdx
+  s_29c9d0bd3145a3::t_1cab69fac65cc5 27
+server/internal/daemon/remote_mcp_broker_test.go
+  s_29c9d0bd3145a3::t_d6c78823128adf 176
+server/internal/daemon/execenv/context.go
+  s_29c9d0bd3145a3::t_d0b5bb86486488 420
+server/internal/daemon/execenv/runtime_config_test.go
+  s_29c9d0bd3145a3::t_a9cb672bee5407 32-40
+apps/docs/content/docs/compare/worktree-managers.fr.mdx
+  s_29c9d0bd3145a3::t_924f0fadebea7d 27
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_29c9d0bd3145a3::t_88ec2edf03adac 44,47-50,807,810-814,1331,1373
+server/internal/daemon/execenv/sidecar_manifest_test.go
+  s_29c9d0bd3145a3::t_96750c07e8fb34 169
+apps/docs/content/docs/providers.zh-Hant.mdx
+  s_29c9d0bd3145a3::t_dbc3ac6a2b8f71 3,9,37
+server/pkg/agent/thinking.go
+  s_29c9d0bd3145a3::t_313e31b39bade3 1131-1132
+server/internal/metrics/labels.go
+  s_29c9d0bd3145a3::t_b4d306ca3cec3d 182
+server/internal/daemon/context_receipt.go
+  s_29c9d0bd3145a3::t_1af7fed1cd1b82 106
+apps/docs/content/docs/providers.fr.mdx
+  s_29c9d0bd3145a3::t_2eed8993e35bb4 3,9,37
+apps/docs/content/docs/compare/linear-jira.fr.mdx
+  s_29c9d0bd3145a3::t_5543625271d306 21
+server/pkg/agent/areal.go
+  s_29c9d0bd3145a3::t_265551a3ec9680 1-289
+apps/docs/content/docs/install-agent-runtime.zh-Hant.mdx
+  s_29c9d0bd3145a3::t_04c64ab1e5b6e7 37,79,148-153
+apps/docs/content/docs/install-agent-runtime.ja.mdx
+  s_29c9d0bd3145a3::t_97fcc659a5d5b6 37,79,148-153
+apps/web/features/landing/i18n/site-zh.ts
+  s_29c9d0bd3145a3::t_770d55ec660774 179
+server/pkg/agent/acp_deliverable_test.go
+  s_29c9d0bd3145a3::t_bb1ec8062d0b0b 174,282-288
+apps/docs/content/docs/environment-variables.pt-BR.mdx
+  s_29c9d0bd3145a3::t_d87aa7bf5a554b 392
+apps/docs/content/docs/compare/worktree-managers.ko.mdx
+  s_29c9d0bd3145a3::t_815a210c16a0ee 27
+server/internal/daemon/execenv/runtime_config.go
+  s_29c9d0bd3145a3::t_d830fa0dacd230 242
+server/pkg/agent/areal_test.go
+  s_29c9d0bd3145a3::t_1865b374f484a8 1-149
+apps/docs/content/docs/install-agent-runtime.ko.mdx
+  s_29c9d0bd3145a3::t_cd4392912c6d57 37,79,148-153
+apps/docs/content/docs/install-agent-runtime.zh.mdx
+  s_29c9d0bd3145a3::t_db582f1367c7bd 37,79,148-153
+apps/docs/content/docs/install-agent-runtime.mdx
+  s_29c9d0bd3145a3::t_be8809e6256ae4 37,79,148-153
+SELF_HOSTING.md
+  s_29c9d0bd3145a3::t_091fe9aebd9133 149
+packages/core/runtimes/display.ts
+  s_29c9d0bd3145a3::t_9e5cbdae66d9d9 40,51
+apps/docs/content/docs/compare/linear-jira.ja.mdx
+  s_29c9d0bd3145a3::t_22144134dfdc54 21
+apps/docs/content/docs/environment-variables.mdx
+  s_29c9d0bd3145a3::t_fd8e2acef324f9 392
+server/pkg/agent/managed_mcp_support.go
+  s_29c9d0bd3145a3::t_685f3647d314c5 12
+apps/docs/content/docs/compare/linear-jira.zh-Hant.mdx
+  s_29c9d0bd3145a3::t_8b3eec22becfa7 21
+README.pt-BR.md
+  s_29c9d0bd3145a3::t_e1e1d7e54d4365 103,170,223,226,247,313
+apps/docs/content/docs/compare/openhands-devin-factory.fr.mdx
+  s_29c9d0bd3145a3::t_580c1c682f1d6f 6,22
+apps/web/features/landing/i18n/en.ts
+  s_29c9d0bd3145a3::t_aa982d1cbcb230 17,22
+server/pkg/agent/hermes_test.go
+  s_29c9d0bd3145a3::t_d2250af58c12a7 3856
+server/migrations/839_runtime_profile_add_areal.down.sql
+  s_29c9d0bd3145a3::t_bcc4afe0b2dcbb 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "604c19389318164eb602686aa67115e0ec462a05",
+  "prompts": {},
+  "sessions": {
+    "s_29c9d0bd3145a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e2e-d1d9-7210-ba7a-a4b44ec05e1f",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_51986c73c3736e": 2
+  }
+}
