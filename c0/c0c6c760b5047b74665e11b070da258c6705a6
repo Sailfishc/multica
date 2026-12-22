@@ -1,0 +1,75 @@
+CLI_AND_DAEMON.md
+  s_3190fada02db12::t_2aa18ccbd9c955 340,551,577
+README.ja.md
+  s_3190fada02db12::t_7a08be8a38be68 236
+README.md
+  s_3190fada02db12::t_c47ed5b96bb5a1 241
+README.pt-BR.md
+  s_3190fada02db12::t_7b7bfbad538718 247
+README.zh.md
+  s_3190fada02db12::t_dd7b8eb399b0f2 226
+SELF_HOSTING.md
+  s_3190fada02db12::t_36cb2d2539d82b 158
+apps/docs/content/docs/install-agent-runtime.fr.mdx
+  s_3190fada02db12::t_0c2db7578e5598 37,150
+apps/docs/content/docs/install-agent-runtime.ja.mdx
+  s_3190fada02db12::t_a009d466acca13 37,150
+apps/docs/content/docs/install-agent-runtime.ko.mdx
+  s_3190fada02db12::t_002ca274cbf3b5 37,150
+apps/docs/content/docs/install-agent-runtime.mdx
+  s_3190fada02db12::t_0b334c45ffb786 37,150
+apps/docs/content/docs/install-agent-runtime.pt-BR.mdx
+  s_3190fada02db12::t_a98b8fc0de7f42 37,150
+apps/docs/content/docs/install-agent-runtime.zh-Hant.mdx
+  s_3190fada02db12::t_5404555636764d 37,150
+apps/docs/content/docs/install-agent-runtime.zh.mdx
+  s_3190fada02db12::t_de6f8b9b10f04b 37,150
+apps/docs/content/docs/providers.fr.mdx
+  s_3190fada02db12::t_7b0d2032de71c5 37
+apps/docs/content/docs/providers.ja.mdx
+  s_3190fada02db12::t_2b0d1d5fa45782 37
+apps/docs/content/docs/providers.ko.mdx
+  s_3190fada02db12::t_c0b70a0693d7ac 37
+apps/docs/content/docs/providers.mdx
+  s_3190fada02db12::t_6d5d8f8e55358f 37
+apps/docs/content/docs/providers.pt-BR.mdx
+  s_3190fada02db12::t_1f8cbfa6bf1174 37
+apps/docs/content/docs/providers.zh-Hant.mdx
+  s_3190fada02db12::t_d15cc95a0e0a8b 37
+apps/docs/content/docs/providers.zh.mdx
+  s_3190fada02db12::t_e955f987bb6c12 37
+packages/views/agents/create/runtime-choice.test.ts
+  s_3190fada02db12::t_39073a5d47929f 125-126
+scripts/agent-cli-command-names.txt
+  s_3190fada02db12::t_0ab3797020ea38 17
+server/internal/daemon/agents_probe.go
+  s_3190fada02db12::t_0325fff8144f15 338
+server/internal/daemon/agents_probe_areal_test.go
+  s_3190fada02db12::t_c881495aae1570 16-19,28-32,34,53,60
+server/internal/daemon/config.go
+  s_3190fada02db12::t_fac8f4c3f43685 317,1057
+server/pkg/agent/acp_deliverable_test.go
+  s_3190fada02db12::t_2358f87bc1288e 174
+server/pkg/agent/agent.go
+  s_3190fada02db12::t_9675e718d905ab 451,715
+server/pkg/agent/areal.go
+  s_3190fada02db12::t_2f0bc6b4b3439e 49,82,272-274,277,290
+server/pkg/agent/areal_test.go
+  s_3190fada02db12::t_d7940e964ad190 42-43,45,61-63,68,95,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c0c0c6c760b5047b74665e11b070da258c6705a6",
+  "prompts": {},
+  "sessions": {
+    "s_3190fada02db12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e8d-53d7-7ce1-b6fd-679bd9285b97",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  }
+}
